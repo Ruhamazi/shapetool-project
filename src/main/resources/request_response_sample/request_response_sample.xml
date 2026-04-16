@@ -1,0 +1,126 @@
+<!-- ===================== CIRCLE ===================== -->
+
+<!-- Request -->
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:ruha="http://example.com/ruha_web">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <ruha:CircleAreaRequest>
+            <ruha:radius>5</ruha:radius>
+        </ruha:CircleAreaRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
+
+        <!-- Response -->
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:ruha="http://example.com/ruha_web">
+<soapenv:Header/>
+<soapenv:Body>
+    <ruha:CircleAreaResponse>
+        <ruha:area>78.54</ruha:area>
+    </ruha:CircleAreaResponse>
+</soapenv:Body>
+</soapenv:Envelope>
+
+
+        <!-- ===================== RECTANGLE ===================== -->
+
+        <!-- Request -->
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:ruha="http://example.com/ruha_web">
+<soapenv:Header/>
+<soapenv:Body>
+    <ruha:RectangleAreaRequest>
+        <ruha:length>10</ruha:length>
+        <ruha:width>6</ruha:width>
+    </ruha:RectangleAreaRequest>
+</soapenv:Body>
+</soapenv:Envelope>
+
+        <!-- Response -->
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:ruha="http://example.com/ruha_web">
+<soapenv:Header/>
+<soapenv:Body>
+    <ruha:RectangleAreaResponse>
+        <ruha:area>60</ruha:area>
+    </ruha:RectangleAreaResponse>
+</soapenv:Body>
+</soapenv:Envelope>
+
+
+        <!-- ===================== TRIANGLE ===================== -->
+
+        <!-- Request -->
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:ruha="http://example.com/ruha_web">
+<soapenv:Header/>
+<soapenv:Body>
+    <ruha:TriangleAreaRequest>
+        <ruha:base>10</ruha:base>
+        <ruha:height>8</ruha:height>
+    </ruha:TriangleAreaRequest>
+</soapenv:Body>
+</soapenv:Envelope>
+
+        <!-- Response -->
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:ruha="http://example.com/ruha_web">
+<soapenv:Header/>
+<soapenv:Body>
+    <ruha:TriangleAreaResponse>
+        <ruha:area>40</ruha:area>
+    </ruha:TriangleAreaResponse>
+</soapenv:Body>
+</soapenv:Envelope>
+
+
+        <!-- ===================== SQUARE ===================== -->
+
+        <!-- Request -->
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:ruha="http://example.com/ruha_web">
+<soapenv:Header/>
+<soapenv:Body>
+    <ruha:SquareAreaRequest>
+        <ruha:side>7</ruha:side>
+    </ruha:SquareAreaRequest>
+</soapenv:Body>
+</soapenv:Envelope>
+
+        <!-- Response -->
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:ruha="http://example.com/ruha_web">
+<soapenv:Header/>
+<soapenv:Body>
+    <ruha:SquareAreaResponse>
+        <ruha:area>49</ruha:area>
+    </ruha:SquareAreaResponse>
+</soapenv:Body>
+</soapenv:Envelope>
+
+
+        <!-- ===================== PARALLELOGRAM ===================== -->
+
+        <!-- Request -->
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:ruha="http://example.com/ruha_web">
+<soapenv:Header/>
+<soapenv:Body>
+    <ruha:ParallelogramAreaRequest>
+        <ruha:base>12</ruha:base>
+        <ruha:height>5</ruha:height>
+    </ruha:ParallelogramAreaRequest>
+</soapenv:Body>
+</soapenv:Envelope>
+
+        <!-- Response -->
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:ruha="http://example.com/ruha_web">
+<soapenv:Header/>
+<soapenv:Body>
+    <ruha:ParallelogramAreaResponse>
+        <ruha:area>60</ruha:area>
+    </ruha:ParallelogramAreaResponse>
+</soapenv:Body>
+</soapenv:Envelope>
